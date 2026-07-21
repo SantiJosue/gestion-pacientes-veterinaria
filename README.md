@@ -1,69 +1,201 @@
-# React + TypeScript + Vite
+# Veterinaria - Gestión de Pacientes
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-06B6D4?logo=tailwindcss&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-black?logo=react)
+![React Hook Form](https://img.shields.io/badge/React_Hook_Form-EC5990?logo=reacthookform&logoColor=white)
 
-Currently, two official plugins are available:
+Aplicación web desarrollada con **React y TypeScript** para la gestión y seguimiento de pacientes veterinarios. Permite registrar mascotas, administrar información de propietarios y controlar el estado de cada consulta mediante una interfaz moderna y responsive.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+# Demo
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+**Aplicación**
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+> https://stalwart-gumdrop-c11c42.netlify.app
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+# Capturas
+
+> Próximamente
+
+<!--
+![Inicio](docs/home.png)
+
+![Formulario](docs/form.png)
+
+![Pacientes](docs/patients.png)
+-->
+
+---
+
+# Características
+
+## Gestión de pacientes
+
+- Registrar nuevos pacientes.
+- Editar información existente.
+- Eliminar pacientes.
+- Visualizar datos de mascotas y propietarios.
+- Seguimiento de consultas veterinarias.
+
+## Formularios
+
+- Formularios reutilizables.
+- Validación de campos.
+- Manejo de errores.
+- Notificaciones mediante React Toastify.
+
+## Interfaz
+
+- Diseño responsive.
+- Componentes reutilizables.
+- Estilos mediante Tailwind CSS.
+- Gestión de estado global con Zustand.
+
+---
+
+# Tecnologías
+
+## Frontend
+
+- React 19
+- TypeScript
+- Vite
+- Tailwind CSS
+- Zustand
+- React Hook Form
+- React Toastify
+- UUID
+
+---
+
+# Arquitectura
+
+```text
+              Usuario
+                  │
+                  ▼
+        React + TypeScript + Vite
+                  │
+                  ▼
+        Zustand (Estado global)
+                  │
+                  ▼
+        Componentes + Formularios
+                  │
+                  ▼
+        Persistencia local
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+# Estructura del proyecto
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```text
+pacientes-zustand
+│
+├── src
+│   ├── components
+│   ├── hooks
+│   ├── store
+│   ├── types
+│   ├── utils
+│   └── main.tsx
+│
+├── public
+├── package.json
+├── vite.config.ts
+└── README.md
 ```
+
+---
+
+# Instalación
+
+## Clonar el repositorio
+
+```bash
+git clone https://github.com/SantiJosue/pacientes-zustand.git
+```
+
+Entrar al proyecto:
+
+```bash
+cd pacientes-zustand
+```
+
+Instalar dependencias:
+
+```bash
+npm install
+```
+
+Ejecutar en desarrollo:
+
+```bash
+npm run dev
+```
+
+---
+
+# Scripts disponibles
+
+```bash
+npm run dev
+```
+
+Inicia el servidor de desarrollo.
+
+```bash
+npm run build
+```
+
+Genera la versión optimizada para producción.
+
+```bash
+npm run lint
+```
+
+Ejecuta ESLint.
+
+```bash
+npm run preview
+```
+
+Previsualiza la versión compilada.
+
+---
+
+# Estado del proyecto
+
+Proyecto finalizado desarrollado como parte del aprendizaje de React moderno.
+
+Fue realizado para practicar:
+
+- TypeScript en aplicaciones React.
+- Manejo de estado global con Zustand.
+- Formularios complejos.
+- Validación de datos.
+- Diseño de interfaces con Tailwind CSS.
+
+---
+
+# Autor
+
+**Santiago Fernández**
+
+Desarrollador Frontend con conocimientos en desarrollo Full Stack utilizando React, TypeScript, Node.js, Express y MongoDB.
+
+GitHub:
+https://github.com/SantiJosue
+
+---
+
+# Licencia
+
+Este proyecto fue desarrollado con fines educativos y de aprendizaje.
